@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #FAF8F3;
+    --bg-surface: #FFFFFF;
+    --bg-muted: #EDE6DC;
+    --text-primary: #2F2D2A;
+    --text-secondary: #666666;
+    --accent-sage: #A8B5A0;
+    --accent-sage-deep: #5B6E52;
+    --btn-bg: #5B6E52;
+    --accent-taupe: #B8A99A;
+    --border-hairline: #E5DED4;
+    --site-font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    --reading-font: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    --reading-size: 16px;
+    --reading-line-height: 1.75;
+    --reading-letter-spacing: 0em;
+  }
+
+  .dark {
+    --bg-canvas: #171614;
+    --bg-surface: #201F1C;
+    --bg-muted: #292723;
+    --text-primary: #EFECE6;
+    --text-secondary: #A6A095;
+    --accent-sage: #8EA184;
+    --accent-sage-deep: #9CB092;
+    --btn-bg: #6A8060;
+    --accent-taupe: #8F8174;
+    --border-hairline: #32302B;
+  }
+
+  body {
+    font-family: var(--site-font-body);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    transition: background-color 0.28s ease, color 0.28s ease;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  .font-mono-nums {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .reading-prose {
+    font-family: var(--reading-font);
+    font-size: var(--reading-size);
+    line-height: var(--reading-line-height);
+    letter-spacing: var(--reading-letter-spacing);
+  }
+}
+
+.site-card {
+  background-color: var(--bg-surface);
+  border-color: var(--border-hairline);
+}
+
+.site-paper-sheet {
+  background-color: color-mix(in srgb, var(--bg-surface) 94%, transparent);
+  border-color: var(--border-hairline);
+}
+
+.dark .site-paper-sheet {
+  background-color: rgba(32, 31, 28, 0.94);
+  border-color: #32302B;
+}
+
+.site-hairline {
+  border-color: var(--border-hairline);
+}
+
+.site-btn-primary {
+  background-color: var(--btn-bg);
+  color: #FFFFFF;
+}
+
+.site-btn-primary:hover {
+  filter: brightness(0.93);
+}
+
+/* Custom calm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 169, 154, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 181, 160, 0.75);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

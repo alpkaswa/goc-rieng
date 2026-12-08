@@ -1,0 +1,6 @@
+{
+  "summary":  "Kế hoạch nâng cấp cơ sở dữ liệu dùng chung lên Cloud SQL (PostgreSQL), đồng bộ xuyên môi trường Dev và Shared App, bảo toàn dữ liệu hiện có, và kiểm thử/sửa lỗi toàn diện backend, frontend, bảo mật và đồng bộ cho Góc Riêng.",
+  "updatedAt":  "2026-12-08T13:06:57.697667832Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
